@@ -35,4 +35,5 @@ Whether that license will be appliable for this specific work
 in your jurisdiction may be currently unknown.
 
 Anyway, since it took some time and money for Pellegrino to
-set up this package, he considers copyright appliable.
+set up this package and redact this text,
+he considers copyright appliable.
